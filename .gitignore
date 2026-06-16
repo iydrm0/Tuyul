@@ -1,0 +1,21 @@
+# --- File konfigurasi berisi API key/secret — JANGAN PERNAH di-push ---
+config.py
+
+# --- Logs ---
+bot.log
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+venv/
+.venv/
+env/
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
